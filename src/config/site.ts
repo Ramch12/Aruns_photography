@@ -1,3 +1,48 @@
+const phoneDisplay =
+  process.env.NEXT_PUBLIC_PHONE_DISPLAY || "+91 98765 43210";
+const phoneNumber =
+  process.env.NEXT_PUBLIC_PHONE_NUMBER || "+919876543210";
+const whatsappNumber =
+  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "919876543210";
+const contactEmail =
+  process.env.NEXT_PUBLIC_CONTACT_EMAIL || "bookings@arunsphotography.in";
+
+function buildSocialUrl(
+  value: string | undefined,
+  baseUrl: string,
+  fallbackUrl: string,
+  stripAt = true
+): string {
+  const trimmed = value?.trim();
+  if (!trimmed) return fallbackUrl;
+  if (trimmed.startsWith("http://") || trimmed.startsWith("https://")) {
+    return trimmed;
+  }
+  const cleanHandle = (stripAt ? trimmed.replace(/^@+/, "") : trimmed).replace(
+    /^\/+|\/+$/g,
+    ""
+  );
+  const separator = baseUrl.endsWith("=") || baseUrl.endsWith("/") ? "" : "/";
+  return `${baseUrl}${separator}${cleanHandle}`;
+}
+
+const instagramUrl = buildSocialUrl(
+  process.env.NEXT_PUBLIC_INSTAGRAM_ID,
+  "https://www.instagram.com",
+  "https://www.instagram.com"
+);
+const facebookUrl = buildSocialUrl(
+  process.env.NEXT_PUBLIC_FACEBOOK_ID,
+  "https://www.facebook.com/profile.php?id=",
+  "https://www.facebook.com/profile.php?id="
+);
+const youtubeUrl = buildSocialUrl(
+  process.env.NEXT_PUBLIC_YOUTUBE_ID,
+  "https://www.youtube.com",
+  "https://www.youtube.com",
+  false
+);
+
 export const SITE_CONFIG = {
   studioName: "Arun's Photography",
   tagline: "Luxury Indian Wedding Photography & Cinematography",
@@ -5,21 +50,20 @@ export const SITE_CONFIG = {
   description:
     "Crafting timeless, editorial, and deeply emotional Indian wedding stories across Udaipur, Jaipur, Delhi, Mumbai, and destinations worldwide.",
   contact: {
-    phoneDisplay: "+91 98765 43210",
-    phoneHref: "tel:+919876543210",
-    whatsappNumber: "919876543210",
-    whatsappHref:
-      "https://wa.me/919876543210?text=Hello%20Arun%27s%20Photography%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20coverage.",
-    email: "bookings@arunsphotography.in",
+    phoneDisplay,
+    phoneHref: `tel:${phoneNumber}`,
+    whatsappNumber,
+    whatsappHref: `https://wa.me/${whatsappNumber}?text=Hello%20Arun%27s%20Photography%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20coverage.`,
+    email: contactEmail,
     address: "Studio 42, Heritage Courtyard, C-Scheme, Jaipur, Rajasthan 302001",
     hours: "Mon – Sat: 10:00 AM – 7:30 PM IST",
     mapEmbedUrl:
       "https://www.google.com/maps?q=Jaipur,Rajasthan,India&output=embed",
   },
   social: {
-    instagram: "https://instagram.com",
-    facebook: "https://facebook.com",
-    youtube: "https://youtube.com",
+    instagram: instagramUrl,
+    facebook: facebookUrl,
+    youtube: youtubeUrl,
   },
   navigation: [
     { label: "Home", href: "/" },
