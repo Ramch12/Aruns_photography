@@ -42,6 +42,9 @@ const youtubeUrl = buildSocialUrl(
   "https://www.youtube.com",
   false
 );
+const studioAddress =
+  process.env.NEXT_PUBLIC_STUDIO_ADDRESS ||
+  "The wedding network studio, Jafarpur, Pandit Deen Dayal Upadhyaya Nagar, Chakiya, Uttar Pradesh 232101";
 
 export const SITE_CONFIG = {
   studioName: "Arun's Photography",
@@ -55,10 +58,11 @@ export const SITE_CONFIG = {
     whatsappNumber,
     whatsappHref: `https://wa.me/${whatsappNumber}?text=Hello%20Arun%27s%20Photography%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20coverage.`,
     email: contactEmail,
-    address: "Studio 42, Heritage Courtyard, C-Scheme, Jaipur, Rajasthan 302001",
+    address: studioAddress,
     hours: "Mon – Sat: 10:00 AM – 7:30 PM IST",
-    mapEmbedUrl:
-      "https://www.google.com/maps?q=Jaipur,Rajasthan,India&output=embed",
+    mapEmbedUrl: `https://www.google.com/maps?q=${encodeURIComponent(
+      studioAddress
+    )}&output=embed`,
   },
   social: {
     instagram: instagramUrl,
