@@ -33,7 +33,7 @@ export async function sendEnquiryEmail(
     process.env.EMAIL_API_ENDPOINT || "https://api.brevo.com/v3/smtp/email";
   const fromAddress =
     process.env.EMAIL_FROM_ADDRESS || "studio@arunsphotography.in";
-  const fromName = process.env.EMAIL_FROM_NAME || "Arun's Photography";
+  const fromName = process.env.EMAIL_FROM_NAME || "The Wedding Network Studio";
   const toAddress =
     process.env.EMAIL_TO_ADDRESS || "bookings@arunsphotography.in";
 

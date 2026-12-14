@@ -26,7 +26,7 @@ export const FALLBACK_IMAGE =
 
 /**
  * Centralized media assets organized by category.
- * Replace these temporary URLs with Arun's Photography production assets when ready.
+ * Replace these temporary URLs with The Wedding Network Studio production assets when ready.
  */
 export const MEDIA_ASSETS = {
   home: {

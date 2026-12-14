@@ -10,7 +10,7 @@ import { MasonryGallery } from "@/components/MasonryGallery";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Discover the story, philosophy, and bespoke wedding photography & cinematography expertise behind Arun's Photography.",
+    "Discover the story, philosophy, and bespoke wedding photography & cinematography expertise behind The Wedding Network Studio.",
 };
 
 export default function AboutPage() {
@@ -18,7 +18,7 @@ export default function AboutPage() {
     <>
       <PageHero
         imageSrc={MEDIA_ASSETS.about.heroBackground}
-        imageAlt="About Arun's Photography"
+        imageAlt="About The Wedding Network Studio"
         eyebrow="Our Story & Philosophy"
         title="Crafting Visual Heirlooms"
         subtitle="A boutique Indian wedding photography and cinematography house devoted to authenticity, elegance, and soulful storytelling."

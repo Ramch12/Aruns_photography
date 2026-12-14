@@ -8,7 +8,7 @@ import { EnquiryForm } from "@/components/EnquiryForm";
 export const metadata: Metadata = {
   title: "Pre-Wedding Cinematography",
   description:
-    "4K pre-wedding cinematography, destination love-story teasers, and narrative couple films by Arun's Photography.",
+    "4K pre-wedding cinematography, destination love-story teasers, and narrative couple films by The Wedding Network Studio.",
 };
 
 export default function PreWeddingVideosPage() {

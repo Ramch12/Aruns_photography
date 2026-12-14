@@ -254,7 +254,7 @@ export default function HomePage() {
         <div className="absolute inset-0">
           <SmartImage
             src={MEDIA_ASSETS.home.ctaBackground}
-            alt="Book your wedding photography with Arun's Photography"
+            alt="Book your wedding photography with The Wedding Network Studio"
             className="w-full h-full"
           />
           <div className="absolute inset-0 bg-black/65" />

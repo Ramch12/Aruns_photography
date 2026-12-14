@@ -8,7 +8,7 @@ import { EnquiryForm } from "@/components/EnquiryForm";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Book Arun's Photography for your wedding, pre-wedding shoot, Haldi & Mehendi, baby photoshoot, or wedding cinematography.",
+    "Book The Wedding Network Studio for your wedding, pre-wedding shoot, Haldi & Mehendi, baby photoshoot, or wedding cinematography.",
 };
 
 export default function ContactPage() {
@@ -16,7 +16,7 @@ export default function ContactPage() {
     <>
       <PageHero
         imageSrc={MEDIA_ASSETS.contact.heroBackground}
-        imageAlt="Contact Arun's Photography"
+        imageAlt="Contact The Wedding Network Studio"
         eyebrow="Let's Connect"
         title="Begin Your Story With Us"
         subtitle="Share your celebration dates, venues, and vision. Our studio team responds to every enquiry within 24 hours."
@@ -162,7 +162,7 @@ export default function ContactPage() {
           </div>
           <div className="w-full h-[360px] sm:h-[420px] overflow-hidden border border-gold/25 shadow-lg bg-espresso/5">
             <iframe
-              title="Arun's Photography Studio Location"
+              title="The Wedding Network Studio Location"
               src={SITE_CONFIG.contact.mapEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

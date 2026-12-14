@@ -47,7 +47,7 @@ const studioAddress =
   "The wedding network studio, Jafarpur, Pandit Deen Dayal Upadhyaya Nagar, Chakiya, Uttar Pradesh 232101";
 
 export const SITE_CONFIG = {
-  studioName: "Arun's Photography",
+  studioName: "The Wedding Network Studio",
   tagline: "Luxury Indian Wedding Photography & Cinematography",
   founderName: "Arun Sharma",
   description:
@@ -56,7 +56,7 @@ export const SITE_CONFIG = {
     phoneDisplay,
     phoneHref: `tel:${phoneNumber}`,
     whatsappNumber,
-    whatsappHref: `https://wa.me/${whatsappNumber}?text=Hello%20Arun%27s%20Photography%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20coverage.`,
+    whatsappHref: `https://wa.me/${whatsappNumber}?text=Hello%20The%20Wedding%20Network%20Studio%2C%20I%20would%20like%20to%20enquire%20about%20wedding%20coverage.`,
     email: contactEmail,
     address: studioAddress,
     hours: "Mon – Sat: 10:00 AM – 7:30 PM IST",
